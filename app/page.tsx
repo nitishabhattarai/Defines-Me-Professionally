@@ -32,7 +32,7 @@ export default async function Home() {
   return (
     <>
       <Header />
-      <main id="top" className="flex-1">
+      <main id="top" className="flex-1 overflow-x-clip">
         <section className="relative isolate overflow-hidden">
           <div aria-hidden className="dot-backdrop absolute inset-0 -z-10" />
           <div className="mx-auto grid max-w-6xl items-center gap-20 px-6 pb-24 pt-32 lg:min-h-svh lg:grid-cols-[1.2fr_1fr] lg:gap-16">
