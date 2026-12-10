@@ -1,21 +1,21 @@
 @import "tailwindcss";
 
 @theme {
-  --color-paper: #fbfaf7;
-  --color-ink: #14121f;
-  --color-muted: #57546a;
-  --color-accent: #4f39f6;
-  --color-lime: #d4f56a;
-  --color-peach: #ffc7ae;
-  --color-sky: #bfe3ff;
-  --color-lilac: #ddd3ff;
-  --color-sun: #ffe27a;
+  --color-paper: #f8f7f3;
+  --color-ink: #1a2433;
+  --color-muted: #525c6b;
+  --color-accent: #1f6070;
+  --color-sage: #bcd8c1;
+  --color-peach: #edcbb8;
+  --color-sky: #c5d9e8;
+  --color-lilac: #d6d5e8;
+  --color-sun: #ecdcae;
 }
 
 @theme inline {
-  --font-sans: var(--font-geist-sans);
-  --font-display: var(--font-bricolage);
-  --font-serif: var(--font-instrument);
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-jakarta);
+  --font-serif: var(--font-lora);
 }
 
 :root {
@@ -33,13 +33,13 @@ body {
 
 @layer components {
   .dot-backdrop {
-    background-image: radial-gradient(rgb(20 18 31 / 0.13) 1px, transparent 1px);
+    background-image: radial-gradient(rgb(26 36 51 / 0.13) 1px, transparent 1px);
     background-size: 26px 26px;
     mask-image: radial-gradient(ellipse at 70% 30%, black, transparent 70%);
   }
 
   .marker {
-    background: linear-gradient(var(--color-lime), var(--color-lime)) no-repeat 0 88% / 100% 0.22em;
+    background: linear-gradient(var(--color-sage), var(--color-sage)) no-repeat 0 88% / 100% 0.22em;
     animation: draw 1s ease 0.9s both;
   }
 
@@ -52,7 +52,7 @@ body {
 
   .tile:hover {
     transform: translateY(-6px) rotate(-0.5deg);
-    box-shadow: 0 24px 40px -20px rgb(20 18 31 / 0.4);
+    box-shadow: 0 24px 40px -20px rgb(26 36 51 / 0.4);
   }
 
   .chip {

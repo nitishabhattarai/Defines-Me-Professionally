@@ -2,13 +2,13 @@
 export function HeroVisual() {
   return (
     <div aria-hidden className="enter relative mx-auto w-full max-w-md [--delay:300ms]">
-      <div className="spin-slow absolute -right-6 -top-10 size-40 rounded-full bg-lime [clip-path:polygon(50%_0,61%_35%,98%_35%,68%_57%,79%_91%,50%_70%,21%_91%,32%_57%,2%_35%,39%_35%)]" />
+      <div className="spin-slow absolute -right-6 -top-10 size-40 rounded-full bg-sage [clip-path:polygon(50%_0,61%_35%,98%_35%,68%_57%,79%_91%,50%_70%,21%_91%,32%_57%,2%_35%,39%_35%)]" />
 
       <div className="relative rotate-2 rounded-3xl border-2 border-ink bg-white shadow-[12px_12px_0_var(--color-ink)] transition-transform duration-500 hover:rotate-0">
         <div className="flex items-center gap-2 border-b-2 border-ink px-5 py-3">
           <span className="size-3 rounded-full bg-peach" />
           <span className="size-3 rounded-full bg-sun" />
-          <span className="size-3 rounded-full bg-lime" />
+          <span className="size-3 rounded-full bg-sage" />
           <span className="ml-3 h-5 flex-1 rounded-full bg-ink/5" />
         </div>
         <div className="space-y-4 p-5">
@@ -44,7 +44,7 @@ export function HeroVisual() {
       <p className="bob absolute -right-2 top-1/3 rounded-full border-2 border-ink bg-white px-4 py-2 text-sm font-semibold shadow-[5px_5px_0_var(--color-ink)] [animation-delay:-2s] sm:-right-8">
         ✓ Accessible
       </p>
-      <p className="bob absolute -bottom-6 right-8 rounded-full border-2 border-ink bg-lime px-4 py-2 text-sm font-semibold shadow-[5px_5px_0_var(--color-ink)] [animation-delay:-4s]">
+      <p className="bob absolute -bottom-6 right-8 rounded-full border-2 border-ink bg-sage px-4 py-2 text-sm font-semibold shadow-[5px_5px_0_var(--color-ink)] [animation-delay:-4s]">
         ⚡ Fast by default
       </p>
     </div>

@@ -17,7 +17,7 @@ import {
 
 const button =
   "inline-flex items-center gap-2 rounded-full px-7 py-4 font-semibold transition duration-300 hover:-translate-y-1";
-const projectColors = ["bg-lilac", "bg-lime", "bg-peach", "bg-sky", "bg-sun"];
+const projectColors = ["bg-lilac", "bg-sage", "bg-peach", "bg-sky", "bg-sun"];
 
 async function getYear() {
   "use cache";
@@ -41,7 +41,7 @@ export default async function Home() {
                 <span className="enter mb-6 block text-sm font-semibold uppercase tracking-widest text-accent">
                   {profile.name} · {profile.title}
                 </span>
-                <span className="block font-display text-5xl font-extrabold leading-[0.98] tracking-tight sm:text-7xl xl:text-[4.5rem]">
+                <span className="block font-display text-5xl font-extrabold leading-[0.98] tracking-tight sm:text-7xl xl:text-[4rem]">
                   <span className="enter block [--delay:80ms]">I turn ideas</span>
                   <span className="enter block [--delay:160ms]">into web apps</span>
                   <span className="enter block [--delay:240ms]">
@@ -82,7 +82,7 @@ export default async function Home() {
                   {skills.map((skill) => (
                     <li key={skill} className="flex items-center whitespace-nowrap font-display text-2xl font-semibold">
                       {skill}
-                      <span aria-hidden className="mx-7 text-lime">✦</span>
+                      <span aria-hidden className="mx-7 text-sage">✦</span>
                     </li>
                   ))}
                 </ul>
@@ -114,29 +114,29 @@ export default async function Home() {
           </ul>
         </Section>
 
-        <div className="rounded-[2.5rem] bg-ink text-white [&_.eyebrow]:text-lime">
+        <div className="rounded-[2.5rem] bg-ink text-white [&_.eyebrow]:text-sage">
           <Section
             id="services"
             eyebrow="Freelance"
             title={
               <>
-                Work with me, <em className="font-serif font-normal text-lime">one to one</em>
+                Work with me, <em className="font-serif font-normal text-sage">one to one</em>
               </>
             }
           >
             <ul className="grid border-t border-white/15 md:grid-cols-2 md:gap-x-12">
               {services.map((service, i) => (
                 <li key={service.title} className="reveal group flex gap-6 border-b border-white/15 py-8">
-                  <span className="font-serif text-3xl text-lime">0{i + 1}</span>
+                  <span className="font-serif text-3xl text-sage">0{i + 1}</span>
                   <div className="transition-transform duration-300 group-hover:translate-x-2">
-                    <h3 className="font-display text-2xl font-semibold group-hover:text-lime">{service.title}</h3>
+                    <h3 className="font-display text-2xl font-semibold group-hover:text-sage">{service.title}</h3>
                     <p className="mt-2 leading-7 text-white/70">{service.text}</p>
                   </div>
                 </li>
               ))}
             </ul>
             <p className="reveal mt-12">
-              <a href="#contact" className={`${button} bg-lime text-ink`}>
+              <a href="#contact" className={`${button} bg-sage text-ink`}>
                 Discuss your project <span aria-hidden>→</span>
               </a>
             </p>
@@ -156,7 +156,7 @@ export default async function Home() {
             {featured.map((project, i) => (
               <li
                 key={project.name}
-                className={`reveal tile flex min-h-96 flex-col p-8 md:p-10 ${i === 0 ? "bg-accent text-white" : "bg-lime"}`}
+                className={`reveal tile flex min-h-96 flex-col p-8 md:p-10 ${i === 0 ? "bg-accent text-white" : "bg-sage"}`}
                
               >
                 <p className="text-sm font-semibold uppercase tracking-widest opacity-80">{project.category}</p>
@@ -259,9 +259,9 @@ export default async function Home() {
         </Section>
 
         <section id="contact" aria-labelledby="contact-title" className="scroll-mt-20 px-4 pb-4">
-          <div className="reveal mx-auto max-w-7xl rounded-[2.5rem] bg-[#26224a] px-6 py-20 text-center text-white md:py-28">
+          <div className="reveal mx-auto max-w-7xl rounded-[2.5rem] bg-[#173f4a] px-6 py-20 text-center text-white md:py-28">
             <h2 id="contact-title" className="font-display text-5xl font-extrabold tracking-tight md:text-8xl">
-              Have an idea? <em className="font-serif font-normal text-lime">Let&apos;s build it.</em>
+              Have an idea? <em className="font-serif font-normal text-sage">Let&apos;s build it.</em>
             </h2>
             <p className="mx-auto mt-8 max-w-xl text-lg leading-8 text-white/85">
               Tell me what you&apos;re building, your timeline and budget, and I&apos;ll get back to you.

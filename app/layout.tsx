@@ -1,22 +1,21 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, Geist, Instrument_Serif } from "next/font/google";
+import { Inter, Lora, Plus_Jakarta_Sans } from "next/font/google";
 import { profile, seo, services, siteUrl, skills } from "@/lib/content";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const body = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
 });
 
-const display = Bricolage_Grotesque({
-  variable: "--font-bricolage",
+const display = Plus_Jakarta_Sans({
+  variable: "--font-jakarta",
   subsets: ["latin"],
 });
 
-const serif = Instrument_Serif({
-  variable: "--font-instrument",
+const serif = Lora({
+  variable: "--font-lora",
   subsets: ["latin"],
-  weight: "400",
   style: "italic",
 });
 
@@ -51,7 +50,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#fbfaf7",
+  themeColor: "#f8f7f3",
 };
 
 const address = {
@@ -104,7 +103,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="en"
       data-scroll-behavior="smooth"
-      className={`${geistSans.variable} ${display.variable} ${serif.variable} antialiased`}
+      className={`${body.variable} ${display.variable} ${serif.variable} antialiased`}
     >
       <body className="flex min-h-screen flex-col font-sans">
         <script

@@ -16,19 +16,19 @@ export default function Image() {
           flexDirection: "column",
           justifyContent: "center",
           padding: 90,
-          background: "#fbfaf7",
-          borderBottom: "28px solid #4f39f6",
-          color: "#14121f",
+          background: "#f8f7f3",
+          borderBottom: "28px solid #1f6070",
+          color: "#1a2433",
         }}
       >
-        <div style={{ fontSize: 30, color: "#4f39f6" }}>
+        <div style={{ fontSize: 30, color: "#1f6070" }}>
           Kathmandu, Nepal
         </div>
         <div style={{ fontSize: 86, marginTop: 24 }}>{profile.name}</div>
-        <div style={{ fontSize: 40, marginTop: 20, color: "#57546a" }}>
+        <div style={{ fontSize: 40, marginTop: 20, color: "#525c6b" }}>
           Senior Frontend Engineer · Freelance Web Developer
         </div>
-        <div style={{ fontSize: 30, marginTop: 48, color: "#57546a" }}>
+        <div style={{ fontSize: 30, marginTop: 48, color: "#525c6b" }}>
           Next.js · React · Angular · TypeScript
         </div>
       </div>
