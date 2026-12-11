@@ -47,6 +47,9 @@ export const metadata: Metadata = {
     follow: true,
     googleBot: { "max-image-preview": "large", "max-snippet": -1 },
   },
+   verification: {
+    google: 'googlefcbcc18375751e7e.html',
+  },
 };
 
 export const viewport: Viewport = {
