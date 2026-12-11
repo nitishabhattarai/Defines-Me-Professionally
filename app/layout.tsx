@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     googleBot: { "max-image-preview": "large", "max-snippet": -1 },
   },
    verification: {
-    google: 'googlefcbcc18375751e7e.html',
+    google: 'pHr2j9xDeQ0OZdT92Z1uDX5nWzTRg4MK7MUEzQxDCXQ',
   },
 };
 
